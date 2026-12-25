@@ -1,0 +1,2 @@
+# Block all direct HTTP downloads of server-side SQL & Website backups
+Require all denied

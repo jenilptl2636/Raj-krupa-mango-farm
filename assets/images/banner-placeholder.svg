@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" fill="none">
+  <defs>
+    <linearGradient id="bbg" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141414"/>
+      <stop offset="50%" stop-color="#22190B"/>
+      <stop offset="100%" stop-color="#0A0A0A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" rx="24" fill="url(#bbg)"/>
+  <circle cx="960" cy="190" r="150" fill="#F5A000" fill-opacity="0.12"/>
+  <text x="80" y="175" fill="#FFD54F" font-family="Poppins, sans-serif" font-size="42" font-weight="800">Raj Krupa Mango Farm</text>
+  <text x="80" y="225" fill="#D6D3D1" font-family="Poppins, sans-serif" font-size="20">Authentic GI-Tagged Talala Gir Kesar Mangoes &amp; Pure Pulp</text>
+</svg>

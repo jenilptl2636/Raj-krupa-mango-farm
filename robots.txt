@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Allow: /index.php
+Allow: /product.php
+Allow: /help.php
+Allow: /track.php
+Allow: /privacy.php
+Allow: /terms.php
+Allow: /refund.php
+Allow: /shipping.php
+Allow: /cookies.php
+Allow: /app/download.php
+
+Disallow: /admin/
+Disallow: /owner/
+Disallow: /staff/
+Disallow: /config/
+Disallow: /database/
+Disallow: /includes/
+Disallow: /api/
+
+Sitemap: https://rajkrupamangofarm.com/sitemap.xml

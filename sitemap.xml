@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://rajkrupamangofarm.com/index.php</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://rajkrupamangofarm.com/product.php?id=1</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rajkrupamangofarm.com/product.php?id=2</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rajkrupamangofarm.com/product.php?id=4</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rajkrupamangofarm.com/product.php?id=5</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rajkrupamangofarm.com/track.php</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rajkrupamangofarm.com/help.php</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rajkrupamangofarm.com/app/download.php</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://rajkrupamangofarm.com/privacy.php</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://rajkrupamangofarm.com/terms.php</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://rajkrupamangofarm.com/refund.php</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://rajkrupamangofarm.com/shipping.php</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://rajkrupamangofarm.com/cookies.php</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+</urlset>

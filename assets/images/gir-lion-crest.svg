@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <linearGradient id="goldCrest" x1="20" y1="20" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="55%" stop-color="#F5A000"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <radialGradient id="girGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14532D" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#041E11"/>
+    </radialGradient>
+  </defs>
+  <circle cx="120" cy="120" r="112" fill="url(#girGlow)" stroke="url(#goldCrest)" stroke-width="5"/>
+  <circle cx="120" cy="120" r="98" stroke="#F5A000" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <!-- Stylized Asiatic Gir Lion Mane Crown Silhouette -->
+  <path d="M120 34l14 15 19-7 5 19 20 3-4 20 17 11-12 16 10 17-17 10 2 20-19 1-7 19-28-6-28 6-7-19-19-1 2-20-17-10 10-17-12-16 17-11-4-20 20-3 5-19 19 7z" fill="#F5A000" fill-opacity="0.16" stroke="url(#goldCrest)" stroke-width="2.5"/>
+  <!-- Lion Head & Regal Brow -->
+  <path d="M90 88c0-18 14-30 30-30s30 12 30 30c0 14-7 25-14 31l-4 15h-24l-4-15c-7-6-14-17-14-31z" fill="url(#goldCrest)" fill-opacity="0.9"/>
+  <circle cx="108" cy="86" r="3.5" fill="#041E11"/>
+  <circle cx="132" cy="86" r="3.5" fill="#041E11"/>
+  <path d="M115 98h10l-5 7z" fill="#041E11"/>
+  <!-- Kesar Mango & Gir Leaf Emblem Below -->
+  <path d="M132 135c12-4 22 2 24 13-11 3-20-2-24-13z" fill="#22C55E"/>
+  <path d="M124 146c15 0 23 12 21 27-2 15-13 28-26 28-13 0-21-9-21-22 0-16 11-33 26-33z" fill="url(#goldCrest)"/>
+  <text x="120" y="220" text-anchor="middle" fill="#FFD54F" font-family="Poppins, sans-serif" font-size="11" font-weight="800" letter-spacing="2">GIR FOREST HERITAGE</text>
+</svg>

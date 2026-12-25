@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1200" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#041A0F"/>
+      <stop offset="50%" stop-color="#0B3B24"/>
+      <stop offset="100%" stop-color="#143D22"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="78%" cy="28%" r="35%">
+      <stop offset="0%" stop-color="#FFD54F" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#F5A000" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#F5A000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="500" fill="url(#sky)"/>
+  <rect width="1200" height="500" fill="url(#sun)"/>
+  <circle cx="940" cy="140" r="68" fill="#FFD54F" fill-opacity="0.88"/>
+  <!-- Gir Hills Silhouette -->
+  <path d="M0 370 Q210 270 430 345 T880 320 T1200 360 L1200 500 L0 500 Z" fill="#072818"/>
+  <path d="M0 415 Q260 355 540 405 T1200 390 L1200 500 L0 500 Z" fill="#03150C"/>
+  <!-- Mango Tree Branches & Hanging Golden Kesar Mangoes -->
+  <circle cx="190" cy="190" r="110" fill="#15803D" fill-opacity="0.45"/>
+  <circle cx="290" cy="160" r="95" fill="#166534" fill-opacity="0.55"/>
+  <path d="M220 190c14 0 22 12 20 26-2 14-12 25-23 25-11 0-18-9-18-21 0-14 9-30 21-30z" fill="#F5A000"/>
+  <path d="M310 170c12 0 19 10 17 22-2 12-10 21-20 21-9 0-16-8-16-18 0-12 8-25 19-25z" fill="#FFD54F"/>
+  <text x="72" y="458" fill="#FFD54F" font-family="Poppins, sans-serif" font-size="22" font-weight="800" letter-spacing="2">JASHAPUR (GIR) KESAR MANGO ORCHARD</text>
+</svg>

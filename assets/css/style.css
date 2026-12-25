@@ -1,0 +1,137 @@
+/* assets/css/style.css - Raj Krupa Mango Farm Luxury Gir Forest + Golden + Emerald Theme */
+:root {
+  --rkm-gold: #F5A000;
+  --rkm-accent: #FFD54F;
+  --rkm-forest-deep: #04190e;
+  --rkm-forest: #0a2e1b;
+  --rkm-emerald: #14532d;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+}
+
+body.rkm-dark {
+  background-color: #04180e;
+  background-image:
+    radial-gradient(circle at 12% 14%, rgba(245, 160, 0, 0.16), transparent 36%),
+    radial-gradient(circle at 86% 24%, rgba(34, 197, 94, 0.16), transparent 38%),
+    radial-gradient(circle at 50% 90%, rgba(21, 128, 61, 0.18), transparent 45%),
+    linear-gradient(160deg, #03150c 0%, #062315 48%, #04160d 100%);
+  background-attachment: fixed;
+  color: #F5F5F4;
+}
+
+.glass-card {
+  background: linear-gradient(145deg, rgba(8, 36, 22, 0.84), rgba(11, 24, 17, 0.90));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(245, 160, 0, 0.25);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.55);
+}
+
+.glass-nav {
+  background: rgba(4, 22, 13, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(245, 160, 0, 0.26);
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #F5A000 0%, #FFD54F 100%);
+  color: #061A0F;
+  font-weight: 800;
+  border-radius: 14px;
+  box-shadow: 0 6px 24px rgba(245, 160, 0, 0.36);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+}
+
+.gold-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(245, 160, 0, 0.58);
+  filter: brightness(1.04);
+}
+
+.gold-btn:active {
+  transform: scale(0.98);
+}
+
+.rkm-input {
+  background: rgba(3, 19, 11, 0.92);
+  border: 1px solid rgba(245, 160, 0, 0.28);
+  color: #FFFFFF;
+  border-radius: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rkm-input:focus {
+  outline: none;
+  border-color: #FFD54F;
+  box-shadow: 0 0 0 3px rgba(245, 160, 0, 0.22);
+}
+
+.product-card {
+  transition: transform 0.26s ease, border-color 0.26s ease, box-shadow 0.26s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 213, 79, 0.65);
+  box-shadow: 0 24px 48px rgba(245, 160, 0, 0.18);
+}
+
+.zoom-img {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.product-card:hover .zoom-img {
+  transform: scale(1.07);
+}
+
+/* Scrolling Offer Ticker */
+.rkm-marquee-wrap {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+.rkm-marquee-track {
+  display: inline-block;
+  padding-left: 100%;
+  animation: rkmMarquee 28s linear infinite;
+}
+
+.rkm-marquee-wrap:hover .rkm-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes rkmMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+@keyframes rkmFadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up {
+  animation: rkmFadeUp 0.38s ease forwards;
+}
+
+@media print {
+  body.rkm-invoice-print {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-card {
+    box-shadow: none !important;
+    border: 1px solid #d1d5db !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+}

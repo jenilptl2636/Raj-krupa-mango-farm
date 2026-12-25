@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bgHarvest" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#052213"/>
+      <stop offset="100%" stop-color="#19200A"/>
+    </linearGradient>
+    <linearGradient id="mFruit" x1="0" y1="0" x2="100" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="24" fill="url(#bgHarvest)"/>
+  <rect x="130" y="250" width="540" height="130" rx="16" fill="#451A03" stroke="#F5A000" stroke-width="3"/>
+  <path d="M145 255h510v28H145z" fill="#F59E0B" fill-opacity="0.28"/>
+  <ellipse cx="260" cy="235" rx="46" ry="58" transform="rotate(-15 260 235)" fill="url(#mFruit)"/>
+  <ellipse cx="360" cy="225" rx="48" ry="62" transform="rotate(10 360 225)" fill="url(#mFruit)"/>
+  <ellipse cx="465" cy="235" rx="46" ry="58" transform="rotate(-8 465 235)" fill="url(#mFruit)"/>
+  <ellipse cx="560" cy="242" rx="44" ry="55" transform="rotate(14 560 242)" fill="url(#mFruit)"/>
+  <text x="400" y="95" text-anchor="middle" fill="#FFD54F" font-family="Poppins, sans-serif" font-size="28" font-weight="800">NATURAL DESI HAY RIPENING</text>
+  <text x="400" y="132" text-anchor="middle" fill="#BBF7D0" font-family="Poppins, sans-serif" font-size="16">100% Carbide-Free • Handpicked Harvest</text>
+</svg>

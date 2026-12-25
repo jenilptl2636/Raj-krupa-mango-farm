@@ -1,0 +1,17 @@
+{
+  "name": "Raj Krupa Mango Farm",
+  "short_name": "Raj Krupa Farm",
+  "description": "Authentic Gir Kesar Mangoes & Pure Pulp Store + Enterprise Farm Portal",
+  "start_url": "./index.php",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#F5A000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "../assets/images/logo-placeholder.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
